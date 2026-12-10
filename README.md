@@ -43,12 +43,13 @@ Text_to_SQL_AI_Assistant/
 │   ├── sql_practice.py
 │   └── company.db
 │
-├── src/
-│   ├── llm_connection.py
-│   ├── sql_generator.py
-│   ├── query_executor.py
-│   ├── sql_validator.py
-│   └── dashboard.py
+src/
+├── llm_connection.py
+├── sql_generator.py
+├── query_executor.py
+├── sql_validator.py
+├── dashboard.py
+└── text_to_sql.py
 │
 ├── assets/
 ├── requirements.txt
@@ -61,7 +62,7 @@ Text_to_SQL_AI_Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Text-to-SQL-AI-Assistant.git
+git clone https://github.com/YazhiniV16/Text-to-SQL-AI-Assistant.git
 cd Text-to-SQL-AI-Assistant
 ```
 
@@ -76,7 +77,7 @@ python -m venv venv
 Windows:
 
 ```bash
-venv\Scripts\activate
+.\venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install dependencies
